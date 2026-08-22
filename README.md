@@ -1,5 +1,9 @@
 # 🌿 Plant Image Denoising Using Autoencoders
 
+> **Open the project in Google Colab:**
+>
+> [▶ Open in Google Colab](https://colab.research.google.com/drive/1wfYTikvn0lWaC52j9ZmCaTWymRPXfg70#scrollTo=zsNMGmDn-t2G)
+
 A deep learning project that uses a **Convolutional Autoencoder** to remove noise from plant leaf images.
 
 The model is trained using **paired images**:
